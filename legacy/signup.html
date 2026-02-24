@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - AVQAS</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/aesthetics.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="login-page">
+    <div class="login-wrapper">
+        <div class="login-side-panel">
+            <div class="side-panel-content">
+                <div class="panel-header">
+                    <a href="index.html" class="btn-back-home">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Back to Home</span>
+                    </a>
+                </div>
+                <div class="panel-body">
+                    <h2>Join AVQAS</h2>
+                    <p class="panel-subtitle">Start Your Journey Today</p>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M16 21V19C16 17.9391 15.5786 16.9217 14.8284 16.1716C14.0783 15.4214 13.0609 15 12 15C10.9391 15 9.92172 15.4214 9.17157 16.1716C8.42143 16.9217 8 17.9391 8 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Easy Registration</h4>
+                                <p>Quick and simple account creation process</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Secure & Reliable</h4>
+                                <p>Your data is protected with enterprise security</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13 10V3L4 14H11V21L20 10H13Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Instant Access</h4>
+                                <p>Get started immediately after registration</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Secure</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">Free</div>
+                            <div class="stat-label">Sign Up</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="side-panel-decoration">
+                <div class="decoration-shape shape-1"></div>
+                <div class="decoration-shape shape-2"></div>
+                <div class="decoration-shape shape-3"></div>
+            </div>
+        </div>
+        
+        <div class="login-container">
+            <div class="login-box">
+                <div class="login-header">
+                    <a href="index.html" class="logo-link">
+                        <div class="logo-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Feed pellets/grain icon -->
+                                <circle cx="8" cy="10" r="2.5" fill="url(#logoGradient)" opacity="0.9"/>
+                                <circle cx="16" cy="10" r="2.5" fill="url(#logoGradient)" opacity="0.9"/>
+                                <circle cx="12" cy="14" r="2.5" fill="url(#logoGradient)" opacity="0.9"/>
+                                <circle cx="6" cy="14" r="2" fill="url(#logoGradient)" opacity="0.7"/>
+                                <circle cx="18" cy="14" r="2" fill="url(#logoGradient)" opacity="0.7"/>
+                                <!-- Quality checkmark -->
+                                <path d="M12 4L14 6L18 2" stroke="url(#logoGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+                                <!-- Monitoring waves -->
+                                <path d="M4 20C4 20 6 18 8 20C10 22 12 20 14 20" stroke="url(#logoGradient)" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                                <path d="M10 20C10 20 12 18 14 20C16 22 18 20 20 20" stroke="url(#logoGradient)" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+                                <defs>
+                                        <linearGradient id="logoGradient" x1="0" y1="0" x2="24" y2="24">
+                                            <stop offset="0%" stop-color="#1F8A54"/>
+                                            <stop offset="50%" stop-color="#2FA76E"/>
+                                            <stop offset="100%" stop-color="#8EE0B6"/>
+                                        </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h2 class="login-logo">AVQAS</h2>
+                    </a>
+                    <h3>Create Account</h3>
+                    <p>Sign up to get started with AVQAS</p>
+                </div>
+
+                <form id="signupForm" class="login-form">
+                    <div class="form-group">
+                        <label for="signupName">Full Name</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16 7C16 9.20914 14.2091 11 12 11C9.79086 11 8 9.20914 8 7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 14C8.13401 14 5 17.134 5 21H19C19 17.134 15.866 14 12 14Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <input type="text" id="signupName" required placeholder="Enter your full name" autocomplete="name">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupUsername">Username</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <input type="text" id="signupUsername" required placeholder="Choose a username" autocomplete="username">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPassword">Password</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M7 11V7C7 5.67392 7.52678 4.40215 8.46447 3.46447C9.40215 2.52678 10.6739 2 12 2C13.3261 2 14.5979 2.52678 15.5355 3.46447C16.4732 4.40215 17 5.67392 17 7V11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <input type="password" id="signupPassword" required placeholder="Create a password" autocomplete="new-password">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupEmail">Email</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <input type="email" id="signupEmail" placeholder="Enter your email" autocomplete="email">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPhone">Phone</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 16.92V19.92C22.0011 20.1985 21.9441 20.4742 21.8325 20.7292C21.7209 20.9842 21.5573 21.2126 21.3528 21.3992C21.1482 21.5857 20.9074 21.7262 20.6446 21.8117C20.3819 21.8972 20.1031 21.9258 19.8282 21.8952C16.7425 21.4906 13.787 20.426 11.19 18.7822C8.77382 17.3141 6.72533 15.2656 5.25722 12.8492C3.61336 10.2522 2.54878 7.29666 2.14418 4.21092C2.11357 3.93607 2.14218 3.65729 2.22773 3.39455C2.31329 3.13181 2.45379 2.89102 2.64034 2.68646C2.8269 2.4819 3.05529 2.3183 3.31029 2.20672C3.56529 2.09514 3.841 2.03814 4.11918 2.03922H7.11918C7.59357 2.03922 8.04889 2.22966 8.38353 2.5643C8.71817 2.89894 8.90861 3.35426 8.90861 3.82865C8.90861 4.78092 9.08918 5.72092 9.43918 6.60092C9.61918 7.05092 9.69918 7.54092 9.66918 8.03092C9.63918 8.52092 9.49918 8.99092 9.25918 9.41092L8.08918 11.2409C9.51435 13.8509 11.5092 15.8457 14.1192 17.2709L15.9492 16.1009C16.3692 15.8609 16.8392 15.7209 17.3292 15.6909C17.8192 15.6609 18.3092 15.7409 18.7592 15.9209C19.6392 16.2709 20.5792 16.4515 21.5315 16.4515C22.0059 16.4515 22.4612 16.6419 22.7958 16.9766C23.1305 17.3112 23.3209 17.7665 23.3209 18.2409L22 16.92Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <input type="tel" id="signupPhone" placeholder="Enter your phone number" autocomplete="tel">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupLocation">Setup Location</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <select id="signupLocation" required>
+                                <option value="">Select a location</option>
+                                <option value="Factory Floor A, Station 1">Factory Floor A, Station 1</option>
+                                <option value="Factory Floor A, Station 2">Factory Floor A, Station 2</option>
+                                <option value="Factory Floor B, Station 1">Factory Floor B, Station 1</option>
+                                <option value="Factory Floor B, Station 2">Factory Floor B, Station 2</option>
+                                <option value="Factory Floor C, Station 1">Factory Floor C, Station 1</option>
+                                <option value="Main Office">Main Office</option>
+                                <option value="Quality Control Lab">Quality Control Lab</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-login-submit">
+                        <span>Create Account</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+
+                <div class="login-divider">
+                    <span>or</span>
+                </div>
+
+                <div class="login-footer">
+                    <p>Already have an account? <a href="login.html">Sign in</a></p>
+                </div>
+
+                <div class="login-background">
+                    <div class="bg-shape bg-shape-1"></div>
+                    <div class="bg-shape bg-shape-2"></div>
+                    <div class="bg-shape bg-shape-3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script>
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('signupName').value;
+            const username = document.getElementById('signupUsername').value;
+            const password = document.getElementById('signupPassword').value;
+            const email = document.getElementById('signupEmail').value;
+            const phone = document.getElementById('signupPhone').value;
+            const role = 'user'; // Default to factory operator
+            const location = document.getElementById('signupLocation').value;
+            
+            // Get existing users
+            const allUsers = localStorage.getItem('allUsers');
+            const users = allUsers ? JSON.parse(allUsers) : [];
+            
+            // Check if username already exists
+            if (users.find(u => u.username === username)) {
+                alert('Username already exists. Please choose another.');
+                return;
+            }
+            
+            // Generate unique 5-digit ID number
+            function generateIdNumber() {
+                return Math.floor(10000 + Math.random() * 90000).toString();
+            }
+            
+            // Create new user
+            const newUser = {
+                id: 'user_' + Date.now(),
+                username: username,
+                password: password,
+                name: name,
+                email: email,
+                phone: phone,
+                role: role,
+                location: location,
+                idNumber: generateIdNumber()
+            };
+            
+            users.push(newUser);
+            localStorage.setItem('allUsers', JSON.stringify(users));
+            
+            // Also add to auth.js users object structure
+            if (typeof users !== 'undefined') {
+                // This would need to be handled by backend in production
+            }
+            
+            alert('Account created successfully! Please login.');
+            window.location.href = 'login.html';
+        });
+    </script>
+</body>
+</html>
+

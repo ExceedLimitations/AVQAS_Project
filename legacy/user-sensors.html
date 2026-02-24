@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensor Calibration - AVQAS</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/user.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/buttons.css">
+</head>
+<body>
+    <button class="sidebar-toggle" onclick="toggleSidebar()" aria-label="Toggle sidebar">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 12H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M3 6H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+    </button>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">
+                <div class="sidebar-logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="8" cy="10" r="2.5" fill="currentColor" opacity="0.9"/>
+                        <circle cx="16" cy="10" r="2.5" fill="currentColor" opacity="0.9"/>
+                        <circle cx="12" cy="14" r="2.5" fill="currentColor" opacity="0.9"/>
+                        <circle cx="6" cy="14" r="2" fill="currentColor" opacity="0.7"/>
+                        <circle cx="18" cy="14" r="2" fill="currentColor" opacity="0.7"/>
+                        <path d="M12 4L14 6L18 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+                        <path d="M4 20C4 20 6 18 8 20C10 22 12 20 14 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                        <path d="M10 20C10 20 12 18 14 20C16 22 18 20 20 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+                    </svg>
+                </div>
+                <h2>AVQAS</h2>
+            </div>
+            <div class="sidebar-account">
+                <div class="account-avatar" id="accountAvatar">U</div>
+                <div class="account-name" id="accountName">User</div>
+                <div class="account-username" id="accountUsername">@username</div>
+                <div class="account-role" id="accountRole">Factory Operator</div>
+                <div class="account-email" id="accountEmail">email@example.com</div>
+                <div class="account-id-number" id="accountIdNumber">ID Number: —</div>
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li>
+                    <a href="index.html">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M9 22V12H15V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="user-dashboard.html">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="7" height="7" stroke="currentColor" stroke-width="2"/>
+                            <rect x="14" y="3" width="7" height="7" stroke="currentColor" stroke-width="2"/>
+                            <rect x="3" y="14" width="7" height="7" stroke="currentColor" stroke-width="2"/>
+                            <rect x="14" y="14" width="7" height="7" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="user-measurements.html">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 3V21H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M7 16L12 11L16 15L21 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Measurements</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="user-reports.html">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14 2H6C5.44772 2 5 2.44772 5 3V21C5 21.5523 5.44772 22 6 22H18C18.5523 22 19 21.5523 19 21V8L14 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M14 2V8H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M16 13H8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M16 17H8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M10 9H9H8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>Reports</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="user-monitoring.html">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>System Monitoring</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="user-sensors.html" class="active">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="2" width="6" height="6" rx="0.5" stroke="currentColor" stroke-width="2"/>
+                            <path d="M7 8L7 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M5 4L9 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>Sensor Calibration</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="dashboard-main">
+        <div class="dashboard-container">
+            <div class="page-header">
+                <div class="header-content">
+                    <h1>
+                        <svg class="page-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="2" width="6" height="6" rx="0.5" stroke="currentColor" stroke-width="2"/>
+                            <path d="M7 8L7 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M5 4L9 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        Sensor Calibration & Management
+                    </h1>
+                    <p class="header-subtitle">Calibrate and manage your measurement sensors</p>
+                </div>
+                <button class="btn-primary" onclick="openAddSensorModal()">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 5V19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    Add Sensor
+                </button>
+            </div>
+
+            <div class="sensors-grid" id="sensorsGrid">
+                <!-- Sensor cards will be populated here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Add/Edit Sensor Modal -->
+    <div id="sensorModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="sensorModalTitle">Add New Sensor</h2>
+                <span class="close" onclick="closeSensorModal()">&times;</span>
+            </div>
+            <form id="sensorForm" class="modal-form" onsubmit="event.preventDefault(); saveSensor();">
+                <input type="hidden" id="sensorId">
+                <div class="form-group">
+                    <label for="sensorName">Sensor Name</label>
+                    <input type="text" id="sensorName" required placeholder="e.g., Camera Sensor 1">
+                </div>
+                <div class="form-group">
+                    <label for="sensorType">Sensor Type</label>
+                    <select id="sensorType" required>
+                        <option value="">Select sensor type</option>
+                        <option value="camera">Camera Sensor</option>
+                        <option value="measurement">Size Measurement Sensor</option>
+                        <option value="temperature">Temperature Sensor</option>
+                        <option value="motion">Motion Sensor</option>
+                        <option value="pressure">Pressure Sensor</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="sensorLocation">Location</label>
+                    <select id="sensorLocation">
+                        <option value="">Select a location</option>
+                        <option value="Factory Floor A, Station 1">Factory Floor A, Station 1</option>
+                        <option value="Factory Floor A, Station 2">Factory Floor A, Station 2</option>
+                        <option value="Factory Floor B, Station 1">Factory Floor B, Station 1</option>
+                        <option value="Factory Floor B, Station 2">Factory Floor B, Station 2</option>
+                        <option value="Factory Floor C, Station 1">Factory Floor C, Station 1</option>
+                        <option value="Main Office">Main Office</option>
+                        <option value="Quality Control Lab">Quality Control Lab</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="calibrationDate">Last Calibration Date</label>
+                    <input type="date" id="calibrationDate">
+                </div>
+                <div class="form-group">
+                    <label for="calibrationNotes">Calibration Notes <span style="color: #ef4444;">*</span></label>
+                    <textarea id="calibrationNotes" rows="3" placeholder="Enter calibration notes or adjustments made..." required></textarea>
+                </div>
+                <div class="form-group" id="sensorStatusGroup" style="display: none;">
+                    <label for="sensorStatus">Sensor Status</label>
+                    <div class="toggle-switch-container">
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="sensorStatus" checked>
+                            <span class="toggle-slider"></span>
+                            <span class="toggle-label" id="sensorStatusLabel">Online</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group" id="deleteSensorGroup" style="display: none; text-align: center;">
+                    <button type="button" class="btn-danger btn-delete-sensor" onclick="deleteSensorFromModal()">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 6H5H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M8 6V4C8 3.46957 8.21071 2.96086 8.58579 2.58579C8.96086 2.21071 9.46957 2 10 2H14C14.5304 2 15.0391 2.21071 15.4142 2.58579C15.7893 2.96086 16 3.46957 16 4V6M19 6V20C19 20.5304 18.7893 21.0391 18.4142 21.4142C18.0391 21.7893 17.5304 22 17 22H7C6.46957 22 5.96086 21.7893 5.58579 21.4142C5.21071 21.0391 5 20.5304 5 20V6H19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Delete Sensor
+                    </button>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn-secondary" onclick="closeSensorModal()">Cancel</button>
+                    <button type="submit" class="btn-primary">Save Sensor</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Profile Edit Modal -->
+    <div id="profileModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Edit Profile</h2>
+                <span class="close" onclick="closeProfileModal()">&times;</span>
+            </div>
+            <form class="modal-form" onsubmit="event.preventDefault(); saveProfile();">
+                <div class="form-group">
+                    <label for="profileName">Full Name</label>
+                    <input type="text" id="profileName" required>
+                </div>
+                <div class="form-group">
+                    <label for="profileEmail">Email</label>
+                    <input type="email" id="profileEmail">
+                </div>
+                <div class="form-group">
+                    <label for="profilePhone">Phone</label>
+                    <input type="tel" id="profilePhone">
+                </div>
+                <div class="form-group">
+                    <label for="profileLocation">Setup Location</label>
+                    <select id="profileLocation">
+                        <option value="">Select a location</option>
+                        <option value="Factory Floor A, Station 1">Factory Floor A, Station 1</option>
+                        <option value="Factory Floor A, Station 2">Factory Floor A, Station 2</option>
+                        <option value="Factory Floor B, Station 1">Factory Floor B, Station 1</option>
+                        <option value="Factory Floor B, Station 2">Factory Floor B, Station 2</option>
+                        <option value="Factory Floor C, Station 1">Factory Floor C, Station 1</option>
+                        <option value="Main Office">Main Office</option>
+                        <option value="Quality Control Lab">Quality Control Lab</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="profileIdNumber">ID Number</label>
+                    <input type="text" id="profileIdNumber" readonly style="background-color: #f5f5f5; cursor: not-allowed;">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn-secondary" onclick="closeProfileModal()">Cancel</button>
+                    <button type="submit" class="btn-primary">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="user.js"></script>
+    <script src="profile-edit.js"></script>
+    <script src="user-sensors.js"></script>
+</body>
+</html>
+
