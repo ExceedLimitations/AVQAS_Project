@@ -48,9 +48,9 @@ sudo npm install -g pm2
 sudo -u postgres psql
 
 # Create database and user
-CREATE DATABASE sincity;
+CREATE DATABASE avqas;
 CREATE USER avqas WITH PASSWORD 'your_secure_password';
-GRANT ALL PRIVILEGES ON DATABASE sincity TO avqas;
+GRANT ALL PRIVILEGES ON DATABASE avqas TO avqas;
 \q
 ```
 
@@ -75,7 +75,7 @@ Update `.env` with production values:
 DB_USER=avqas
 DB_HOST=localhost
 DB_PASSWORD=your_secure_password
-DB_NAME=sincity
+DB_NAME=avqas
 DB_PORT=5432
 JWT_SECRET=generate_a_strong_random_secret_here
 PORT=3000
@@ -201,9 +201,9 @@ Create a backup script `/home/user/backup-db.sh`:
 #!/bin/bash
 BACKUP_DIR="/home/user/backups"
 DATE=$(date +%Y%m%d_%H%M%S)
-pg_dump -U avqas sincity > "$BACKUP_DIR/sincity_$DATE.sql"
+pg_dump -U avqas avqas > "$BACKUP_DIR/avqas_$DATE.sql"
 # Keep only last 7 days
-find $BACKUP_DIR -name "sincity_*.sql" -mtime +7 -delete
+find $BACKUP_DIR -name "avqas_*.sql" -mtime +7 -delete
 ```
 
 Set up cron job:
@@ -247,7 +247,7 @@ sudo systemctl reload nginx
 If schema changes are needed:
 ```bash
 cd server
-psql -U avqas -d sincity < migration.sql
+psql -U avqas -d avqas < migration.sql
 ```
 
 ## Security Checklist

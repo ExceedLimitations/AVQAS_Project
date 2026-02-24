@@ -21,7 +21,7 @@ psql --version
 ```bash
 # Clone the repository
 git clone <your-repo-url>
-cd sincity
+cd AVQAS
 
 # Install frontend dependencies
 npm install
@@ -37,11 +37,11 @@ cd ..
 ```bash
 # Create database (using psql)
 psql -U postgres
-CREATE DATABASE sincity;
+CREATE DATABASE avqas;
 \q
 
 # Or use createdb command
-createdb -U postgres sincity
+createdb -U postgres avqas
 ```
 
 ## Step 4: Configure Environment
@@ -115,7 +115,7 @@ lsof -ti:3000 | xargs kill
 ### Database Connection Failed
 - Check PostgreSQL is running
 - Verify credentials in `.env`
-- Ensure database `sincity` exists
+- Ensure database `avqas` exists
 
 ### Module Not Found
 ```bash

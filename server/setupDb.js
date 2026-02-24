@@ -25,7 +25,7 @@ async function setup() {
         await rootClient.connect();
         console.log("Connected to 'postgres' database.");
 
-        const dbName = process.env.DB_NAME || 'sincity';
+        const dbName = process.env.DB_NAME || 'avqas';
 
         // Check if db exists
         const res = await rootClient.query(`SELECT 1 FROM pg_database WHERE datname = $1`, [dbName]);
@@ -44,11 +44,11 @@ async function setup() {
     }
 
     // 2. Connect to the new database and run schema
-    const dbClient = new Client({ ...config, database: process.env.DB_NAME || 'sincity' });
+    const dbClient = new Client({ ...config, database: process.env.DB_NAME || 'avqas' });
 
     try {
         await dbClient.connect();
-        console.log(`Connected to '${process.env.DB_NAME || 'sincity'}' database.`);
+        console.log(`Connected to '${process.env.DB_NAME || 'avqas'}' database.`);
 
         const schemaPath = path.join(__dirname, 'schema.sql');
         const schemaSql = fs.readFileSync(schemaPath, 'utf8');

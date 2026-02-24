@@ -202,7 +202,7 @@ export default function Settings() {
                                                 <label className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground ml-1">Bio / Role Description</label>
                                                 <textarea
                                                     rows={3}
-                                                    placeholder="Software Engineer at Sincity..."
+                                                    placeholder="Software Engineer at AVQAS..."
                                                     className="w-full bg-secondary/30 border border-border/50 rounded-xl px-4 py-2.5 text-sm font-medium focus:bg-background focus:ring-2 focus:ring-primary/20 focus:border-primary/50 outline-none transition-all resize-none"
                                                 />
                                             </div>

@@ -19,7 +19,7 @@
         "express",
         "postgresql"
     ],
-    "author": "SinCity",
+    "author": "AVQAS",
     "license": "UNLICENSED",
     "dependencies": {
         "bcryptjs": "^2.4.3",

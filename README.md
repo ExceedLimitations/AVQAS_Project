@@ -49,7 +49,7 @@ AVQAS is a comprehensive IoT management platform for monitoring and managing sen
 ### 1. Clone the repository
 ```bash
 git clone <repository-url>
-cd sincity
+cd AVQAS
 ```
 
 ### 2. Install frontend dependencies
@@ -75,7 +75,7 @@ Edit the `.env` file with your configuration:
 DB_USER=postgres
 DB_HOST=localhost
 DB_PASSWORD=your_password
-DB_NAME=sincity
+DB_NAME=avqas
 DB_PORT=5432
 JWT_SECRET=your_jwt_secret_key
 PORT=5000
@@ -121,7 +121,7 @@ npm start
 ## Project Structure
 
 ```
-sincity/
+AVQAS/
 ├── src/                    # Frontend source
 │   ├── components/         # React components
 │   │   ├── dashboard/      # Dashboard components
